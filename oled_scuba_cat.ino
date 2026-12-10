@@ -11,8 +11,8 @@
 #include "frames.h"
 
 // -----------------------------------------
-const char* WIFI_SSID = "H155-381_A778";
-const char* WIFI_PASS = "Bq7qL6eYAqN";
+const char* WIFI_SSID = "wifi";
+const char* WIFI_PASS = "wifi pass";
 const char* TIME_ZONE = "Europe/Landon";  //change according to your own timezone see from the readme description
 const uint8_t OLED_ADDR = 0x3C;          // try 0x3D if the screen stays blank
 const uint16_t FRAME_MS = 40;           
